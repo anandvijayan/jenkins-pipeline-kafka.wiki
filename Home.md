@@ -1,7 +1,7 @@
 #Jenkins Pipeline using Kafka
 
 The purpose of this wiki page was to demonstrate the complete release management workflow using Jenkins pipelining using Kafka to asynchronously deploy applications to servers in different landscapes. Ansible is used to schedule the deployment to occur at a stipulated time in future. There are several steps involved in accomplishing this.
-![jenkins-pipeline-kafka](![jenkins-pipeline-kafka](https://drive.google.com/file/d/0B_SzCv6ITVKheTQ2TWdGbG4xSnc/view?usp=sharing))
+(![jenkins-pipeline-kafka](https://drive.google.com/file/d/0B_SzCv6ITVKheTQ2TWdGbG4xSnc/view?usp=sharing)
 ##Pre-requisites
 1. Jenkins 2.0 has already been installed on jenkinshost
 2. Ansible has been installed on jenkinshost and ssh tunnel has been setup from jenkinshost to apphost.
