@@ -9,4 +9,7 @@ The purpose of this wiki page was to demonstrate the complete release management
 4. Zookeper server is running on installed on zoohost
 5. Kafka producer is available on jenkinshost and kafka consumer is available on apphost
 
-##Steps involved in the 
+##Steps involved in the setup
+1. Jenkins checkout code from scm, runs a maven build and deploys artifacts (ear/war/zip) to a repository.
+2. After the deployment a kafka producer queues up a message in format LANDSCAPE|ARTIFACTNAME (e.g. DEV|M.ear)
+<pre>echo -e "DEV|M.ear" | bin/kafka-console-producer.sh --broker-list kafkahost:9092 --topic JenkinsPipeline</pre>
